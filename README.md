@@ -4,7 +4,7 @@
 ![Server Coverage](https://img.shields.io/badge/coverage-90%2B%25-brightgreen)
 ![Platform](https://img.shields.io/badge/platform-iOS-000000?logo=apple)
 
-IOS App Store: https://apps.apple.com/ca/app/trove-wishlist-manager/id6759027450
+IOS App Store (mobile): https://apps.apple.com/ca/app/trove-wishlist-manager/id6759027450
 
 *Overview of private repo*
 
