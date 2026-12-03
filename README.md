@@ -4,6 +4,10 @@
 ![Server Coverage](https://img.shields.io/badge/coverage-90%2B%25-brightgreen)
 ![Platform](https://img.shields.io/badge/platform-iOS-000000?logo=apple)
 
+IOS App Store: https://apps.apple.com/ca/app/trove-wishlist-manager/id6759027450
+
+*Overview of private repo*
+
 Trove is a single place for everything you find online. Instead of scattering products across screenshots, bookmarks, notes, and platform-specific wishlists, Trove pulls it all into one organized, searchable library that acts as your source of truth.
 
 Share a link from any app, snap a photo, pick from your gallery, paste a URL, or just type what you're looking for — Trove handles the rest. AI extracts the product details, assigns a category, and stores it. When you need to find something later, the AI Rummage assistant searches through everything you've ever saved using natural language, so you get results instantly instead of scrolling through old screenshots or digging through bookmarks.
